@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T07:58:29.810Z",
+  "generatedAt": "2026-11-28T20:15:12.574Z",
   "market": {
     "goldUsdOz": 3650,
-    "usdKrw": 1340.75,
+    "usdKrw": 1340.4,
     "domesticPremiumPct": 0,
-    "goldUpdatedAt": "2026-11-28T07:58:21Z",
+    "goldUpdatedAt": "2026-11-28T20:14:56Z",
     "fxDate": "2026-11-28"
   },
   "sources": [
@@ -222,7 +222,7 @@
     {
       "date": "2026-11-28",
       "goldUsdOz": 3650,
-      "usdKrw": 1340.75
+      "usdKrw": 1340.4
     }
   ]
 }
